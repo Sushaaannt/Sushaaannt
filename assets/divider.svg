@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff1f4b" stop-opacity="0"/><stop offset=".3" stop-color="#ff1f4b"/><stop offset=".7" stop-color="#00e5ff"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient></defs>
+<style>.s{animation:mv 3s linear infinite}@keyframes mv{from{transform:translateX(-200px)}to{transform:translateX(1200px)}}</style>
+<path d="M0,12 Q300,22 600,12 T1200,12" fill="none" stroke="url(#g)" stroke-width="2"/>
+<circle class="s" cx="0" cy="12" r="3.5" fill="#fff"/>
+</svg>
