@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14141f"/><stop offset="1" stop-color="#08080f"/></linearGradient>
+  <radialGradient id="gw" cx="88%" cy="12%" r="65%"><stop offset="0" stop-color="#ff1f4b" stop-opacity=".32"/><stop offset="1" stop-color="#ff1f4b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff1f4b"/><stop offset=".6" stop-color="#ff1f4b" stop-opacity=".1"/><stop offset="1" stop-color="#ff1f4b" stop-opacity=".5"/></linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <clipPath id="c"><rect width="590" height="330" rx="22"/></clipPath>
+</defs>
+<style>
+  .ti{font:italic 900 30px 'Arial Black','Helvetica Neue',Impact,sans-serif;fill:#fff;letter-spacing:1px}
+  .d{font:500 16px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#b4b4c8}
+  .chip{font:700 12px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#fff;letter-spacing:.5px}
+  .cta{font:800 13px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:3px;fill:#ff1f4b}
+  .tag{font:700 11px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:3px;fill:#8a8aa3}
+  .run{stroke-dasharray:140 1600;animation:run 5s linear infinite}
+  @keyframes run{to{stroke-dashoffset:-1740}}
+  .ar{animation:ar 1.6s ease-in-out infinite} @keyframes ar{50%{transform:translateX(6px)}}
+  .gly{animation:fl 5s ease-in-out infinite} @keyframes fl{50%{transform:translateY(-8px)}}
+</style>
+<g clip-path="url(#c)">
+  <rect width="590" height="330" fill="url(#bg)"/>
+  <rect width="590" height="330" fill="url(#gw)"/>
+  <g class="gly"><circle cx="470" cy="92" r="44" fill="none" stroke="#ff1f4b" stroke-width="7" filter="url(#gl)" opacity=".8"/>
+<circle cx="470" cy="92" r="44" fill="none" stroke="#ff1f4b" stroke-width="5"/>
+<circle cx="520" cy="92" r="44" fill="none" stroke="#ffb3c2" stroke-width="7" filter="url(#gl)" opacity=".5"/>
+<circle cx="520" cy="92" r="44" fill="none" stroke="#ffb3c2" stroke-width="5"/>
+<path d="M520 36 l8 -12 h-16 z" fill="#ffffff"/></g>
+</g>
+<text x="36" y="54" class="tag">PROJECT</text>
+<text x="36" y="128" class="ti">Wedding Invitation</text>
+<rect x="36" y="144" width="56" height="3" rx="1.5" fill="#ff1f4b"/>
+<text x="36" y="176" class="d">A cinematic, animated digital wedding invite with</text><text x="36" y="201" class="d">smooth reveals, music and a mobile-first layout.</text>
+<rect x="36" y="236" width="110" height="30" rx="15" fill="#ff1f4b" fill-opacity=".1" stroke="#ff1f4b" stroke-opacity=".5"/><text x="91" y="256" text-anchor="middle" class="chip">TypeScript</text><rect x="156" y="236" width="85" height="30" rx="15" fill="#ff1f4b" fill-opacity=".1" stroke="#ff1f4b" stroke-opacity=".5"/><text x="199" y="256" text-anchor="middle" class="chip">Next.js</text><rect x="251" y="236" width="77" height="30" rx="15" fill="#ff1f4b" fill-opacity=".1" stroke="#ff1f4b" stroke-opacity=".5"/><text x="290" y="256" text-anchor="middle" class="chip">Vercel</text>
+<g class="ar"><text x="36" y="306" class="cta">LIVE DEMO →</text></g>
+<rect x="1" y="1" width="588" height="328" rx="21" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<rect class="run" x="1" y="1" width="588" height="328" rx="21" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".8"/>
+</svg>

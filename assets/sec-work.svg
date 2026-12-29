@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="86" viewBox="0 0 1200 86">
+<defs>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#ff1f4b"/><stop offset="1" stop-color="#ff1f4b" stop-opacity="0"/></linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5"/></filter>
+</defs>
+<style>
+  .n{font:900 15px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#fff}
+  .ti{font:italic 900 34px 'Arial Black','Helvetica Neue',Impact,sans-serif;letter-spacing:3px;fill:#fff}
+  .su{font:600 13px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#8a8aa3}
+  .dot{animation:mv 3.5s ease-in-out infinite}
+  @keyframes mv{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(692px);opacity:0}}
+  .sp{animation:sp 8s linear infinite;transform-origin:34px 43px} @keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<g>
+  <polygon points="34,13 60,28 60,58 34,73 8,58 8,28" fill="#ff1f4b" opacity=".35" filter="url(#gl)"/>
+  <polygon points="34,13 60,28 60,58 34,73 8,58 8,28" fill="#0b0b14" stroke="#ff1f4b" stroke-width="2"/>
+  <g class="sp"><polygon points="34,4 68,23.5 68,62.5 34,82 0,62.5 0,23.5" fill="none" stroke="#ff1f4b" stroke-opacity=".35" stroke-dasharray="4 7"/></g>
+  <text x="34" y="48.5" text-anchor="middle" class="n">03</text>
+</g>
+<text x="84" y="44" class="ti">FEATURED WORK</text>
+<text x="86" y="68" class="su">things i shipped</text>
+<rect x="468" y="31" width="732" height="2" fill="url(#ln)"/>
+<circle class="dot" cx="468" cy="32" r="4" fill="#fff"/>
+</svg>

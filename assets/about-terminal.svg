@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#ff1f4b"/><stop offset=".5" stop-color="#7a3cff"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121220"/><stop offset="1" stop-color="#08080f"/></linearGradient>
+  <radialGradient id="a1" cx="95%" cy="100%" r="55%"><stop offset="0" stop-color="#00e5ff" stop-opacity=".16"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="a2" cx="0%" cy="0%" r="50%"><stop offset="0" stop-color="#ff1f4b" stop-opacity=".18"/><stop offset="1" stop-color="#ff1f4b" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="1200" height="440" rx="22"/></clipPath>
+</defs>
+<style>
+  .code{font:500 17px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+  .ln-n{font:500 15px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#3d3d55}
+  .ln{animation:in .5s ease-out backwards}
+  @keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+  .cur{animation:bk 1s steps(1) infinite} @keyframes bk{50%{opacity:0}}
+  .tab{font:600 13px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#9a9ab5;letter-spacing:1px}
+</style>
+<g clip-path="url(#c)">
+  <rect width="1200" height="440" fill="url(#bg)"/>
+  <rect width="1200" height="440" fill="url(#a1)"/>
+  <rect width="1200" height="440" fill="url(#a2)"/>
+  <rect width="1200" height="52" fill="#0d0d18"/>
+  <rect y="52" width="1200" height="1" fill="#fff" opacity=".07"/>
+  <circle cx="30" cy="26" r="7" fill="#ff5f57"/><circle cx="54" cy="26" r="7" fill="#febc2e"/><circle cx="78" cy="26" r="7" fill="#28c840"/>
+  <rect x="490" y="12" width="220" height="28" rx="8" fill="#16162a" stroke="#fff" stroke-opacity=".06"/>
+  <text x="600" y="31" text-anchor="middle" class="tab">~/sushant/profile.ts</text>
+  <text x="1172" y="31" text-anchor="end" class="tab" fill="#5a5a75">TS · UTF-8</text>
+  <rect x="56" y="70" width="1" height="350" fill="#fff" opacity=".05"/>
+  <g class="ln" style="animation-delay:0.30s"><text x="74" y="118" class="ln-n"> 1</text><text x="116" y="118" class="code" xml:space="preserve"><tspan fill="#6b6b85">// hey there, thanks for stopping by</tspan></text></g>
+<g class="ln" style="animation-delay:0.52s"><text x="74" y="147" class="ln-n"> 2</text><text x="116" y="147" class="code" xml:space="preserve"><tspan fill="#ff4d8d">const</tspan><tspan fill="#e8e8f0"> </tspan><tspan fill="#9d7bff">sushant</tspan><tspan fill="#e8e8f0"> = {</tspan></text></g>
+<g class="ln" style="animation-delay:0.74s"><text x="74" y="176" class="ln-n"> 3</text><text x="116" y="176" class="code" xml:space="preserve"><tspan fill="#e8e8f0">  </tspan><tspan fill="#00e5ff">role</tspan><tspan fill="#e8e8f0">:        </tspan><tspan fill="#e8e8f0">[</tspan><tspan fill="#ffd479">"Web Developer"</tspan><tspan fill="#e8e8f0">, </tspan><tspan fill="#ffd479">"QA Automation Engineer"</tspan><tspan fill="#e8e8f0">]</tspan><tspan fill="#e8e8f0">,</tspan></text></g>
+<g class="ln" style="animation-delay:0.96s"><text x="74" y="205" class="ln-n"> 4</text><text x="116" y="205" class="code" xml:space="preserve"><tspan fill="#e8e8f0">  </tspan><tspan fill="#00e5ff">superpower</tspan><tspan fill="#e8e8f0">:  </tspan><tspan fill="#ffd479">"turning ideas into polished, animated products"</tspan><tspan fill="#e8e8f0">,</tspan></text></g>
+<g class="ln" style="animation-delay:1.18s"><text x="74" y="234" class="ln-n"> 5</text><text x="116" y="234" class="code" xml:space="preserve"><tspan fill="#e8e8f0">  </tspan><tspan fill="#00e5ff">stack</tspan><tspan fill="#e8e8f0">:       </tspan><tspan fill="#e8e8f0">[</tspan><tspan fill="#ffd479">"TypeScript"</tspan><tspan fill="#e8e8f0">, </tspan><tspan fill="#ffd479">"React"</tspan><tspan fill="#e8e8f0">, </tspan><tspan fill="#ffd479">"Next.js"</tspan><tspan fill="#e8e8f0">, </tspan><tspan fill="#ffd479">"Java"</tspan><tspan fill="#e8e8f0">, </tspan><tspan fill="#ffd479">"Selenium"</tspan><tspan fill="#e8e8f0">]</tspan><tspan fill="#e8e8f0">,</tspan></text></g>
+<g class="ln" style="animation-delay:1.40s"><text x="74" y="263" class="ln-n"> 6</text><text x="116" y="263" class="code" xml:space="preserve"><tspan fill="#e8e8f0">  </tspan><tspan fill="#00e5ff">currently</tspan><tspan fill="#e8e8f0">:   </tspan><tspan fill="#ffd479">"crafting cinematic web experiences"</tspan><tspan fill="#e8e8f0">,</tspan></text></g>
+<g class="ln" style="animation-delay:1.62s"><text x="74" y="292" class="ln-n"> 7</text><text x="116" y="292" class="code" xml:space="preserve"><tspan fill="#e8e8f0">  </tspan><tspan fill="#00e5ff">weakness</tspan><tspan fill="#e8e8f0">:    </tspan><tspan fill="#ffd479">"tweaking animations at 2 AM"</tspan><tspan fill="#e8e8f0">,</tspan></text></g>
+<g class="ln" style="animation-delay:1.84s"><text x="74" y="321" class="ln-n"> 8</text><text x="116" y="321" class="code" xml:space="preserve"><tspan fill="#e8e8f0">  </tspan><tspan fill="#00e5ff">motto</tspan><tspan fill="#e8e8f0">:       </tspan><tspan fill="#ffd479">"Ship it. Test it. Make it look cool."</tspan><tspan fill="#e8e8f0">,</tspan></text></g>
+<g class="ln" style="animation-delay:2.06s"><text x="74" y="350" class="ln-n"> 9</text><text x="116" y="350" class="code" xml:space="preserve"><tspan fill="#e8e8f0">};</tspan></text></g>
+<g class="ln" style="animation-delay:2.28s"><text x="74" y="379" class="ln-n">10</text><text x="116" y="379" class="code" xml:space="preserve"><tspan fill="#ff4d8d">export default</tspan><tspan fill="#e8e8f0"> </tspan><tspan fill="#9d7bff">sushant</tspan><tspan fill="#e8e8f0">;</tspan></text></g>
+  <rect class="cur" x="351" y="363" width="10" height="21" fill="#00e5ff"/>
+</g>
+<rect x="1" y="1" width="1198" height="438" rx="21" fill="none" stroke="url(#edge)" stroke-opacity=".6" stroke-width="1.5"/>
+</svg>
