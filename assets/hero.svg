@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter>
+  <linearGradient id="nameG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#ffd1dc"/><stop offset="1" stop-color="#ff1f4b"/></linearGradient>
+  <linearGradient id="nameG2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset=".6" stop-color="#9d7bff"/><stop offset="1" stop-color="#ff1f4b"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#ff1f4b"/><stop offset=".5" stop-color="#7a3cff"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+  <radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff1f4b" stop-opacity=".9"/><stop offset=".55" stop-color="#5a0a22" stop-opacity=".9"/><stop offset="1" stop-color="#0b0b14"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+  <radialGradient id="fadeG" cx="70%" cy="50%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="gridMask"><rect width="1200" height="520" fill="url(#fadeG)"/></mask>
+  <clipPath id="c"><rect width="1200" height="520" rx="28"/></clipPath>
+</defs>
+<style>
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes spinr{to{transform:rotate(-360deg)}}
+  @keyframes drift1{50%{transform:translate(80px,40px)}}
+  @keyframes drift2{50%{transform:translate(-90px,-30px)}}
+  @keyframes drift3{50%{transform:translate(40px,-60px)}}
+  @keyframes breathe{50%{opacity:.55}}
+  .b1{animation:drift1 14s ease-in-out infinite} .b2{animation:drift2 17s ease-in-out infinite} .b3{animation:drift3 12s ease-in-out infinite}
+  .web path{fill:none;stroke:#fff;stroke-opacity:.09;stroke-width:1.1}
+  .hi{font:600 18px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#9a9ab5;letter-spacing:2px}
+  .name{font:italic 900 104px 'Arial Black','Helvetica Neue',Impact,sans-serif;letter-spacing:2px}
+  .gr{fill:#ff1f4b;opacity:.75;animation:gr 3s infinite steps(1)} .gc{fill:#00e5ff;opacity:.75;animation:gc 3s infinite steps(1)}
+  @keyframes gr{0%,88%,100%{transform:translate(-3px,1px)}90%{transform:translate(-11px,-2px)}93%{transform:translate(6px,3px)}}
+  @keyframes gc{0%,88%,100%{transform:translate(3px,-1px)}90%{transform:translate(10px,3px)}93%{transform:translate(-7px,-3px)}}
+  .role{font:800 20px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:4px;fill:#00e5ff;opacity:0;animation:role 9s infinite}
+  @keyframes role{0%{opacity:0;transform:translateY(12px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-12px)}}
+  .caret{animation:bk 1s steps(1) infinite} @keyframes bk{50%{opacity:0}}
+  .chip{font:700 13px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#fff;letter-spacing:.5px}
+  .pill{font:800 12px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:2.5px;fill:#fff}
+  .pdot{animation:breathe 1.4s ease-in-out infinite}
+  .ring1{transform-origin:930px 250px;animation:spin 30s linear infinite}
+  .ring2{transform-origin:930px 250px;animation:spinr 20s linear infinite}
+  .hexo{transform-origin:930px 250px;animation:spin 40s linear infinite}
+  .coreb{animation:breathe 3s ease-in-out infinite}
+  .mono{font:900 italic 58px 'Arial Black','Helvetica Neue',Impact,sans-serif;fill:#fff;letter-spacing:-2px}
+  .foot{font:600 12px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#6b6b85;letter-spacing:2px}
+  .spider{animation:bob 4s ease-in-out infinite} @keyframes bob{50%{transform:translateY(22px)}}
+</style>
+<g clip-path="url(#c)">
+  <rect width="1200" height="520" fill="#06060b"/>
+  <g filter="url(#blur)">
+    <circle class="b1" cx="180" cy="120" r="200" fill="#ff1f4b" opacity=".42"/>
+    <circle class="b2" cx="1000" cy="420" r="230" fill="#00e5ff" opacity=".28"/>
+    <circle class="b3" cx="700" cy="80" r="170" fill="#7a3cff" opacity=".38"/>
+  </g>
+  <rect width="1200" height="520" fill="url(#grid)" mask="url(#gridMask)"/>
+  <g class="web"><path d="M0,0 L330,0"/><path d="M0,0 L322,73"/><path d="M0,0 L297,143"/><path d="M0,0 L258,206"/><path d="M0,0 L206,258"/><path d="M0,0 L143,297"/><path d="M0,0 L73,322"/><path d="M0,0 L0,330"/><path d="M50,0 Q43,5 49,11 Q41,14 45,22 Q37,23 39,31 Q31,31 31,39 Q23,37 22,45 Q14,41 11,49 Q5,43 0,50"/><path d="M100,0 Q87,10 97,22 Q83,29 90,43 Q74,47 78,62 Q62,62 62,78 Q47,74 43,90 Q29,83 22,97 Q10,87 0,100"/><path d="M150,0 Q130,15 146,33 Q124,43 135,65 Q111,70 117,94 Q93,93 94,117 Q70,111 65,135 Q43,124 33,146 Q15,130 0,150"/><path d="M200,0 Q174,20 195,45 Q165,58 180,87 Q148,93 156,125 Q124,124 125,156 Q93,148 87,180 Q58,165 45,195 Q20,174 0,200"/><path d="M250,0 Q217,24 244,56 Q206,72 225,108 Q185,116 195,156 Q155,155 156,195 Q116,185 108,225 Q72,206 56,244 Q24,217 0,250"/><path d="M300,0 Q261,29 292,67 Q248,87 270,130 Q222,140 235,187 Q186,186 187,235 Q140,222 130,270 Q87,248 67,292 Q29,261 0,300"/></g>
+  <rect width="1200" height="520" filter="url(#noise)"/>
+
+  <!-- emblem -->
+  <circle cx="930" cy="250" r="190" fill="none" stroke="#fff" stroke-opacity=".06"/>
+  <circle cx="930" cy="250" r="150" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <circle cx="930" cy="250" r="112" fill="none" stroke="#fff" stroke-opacity=".07"/>
+  <g class="ring1"><circle cx="930" cy="250" r="150" fill="none" stroke="url(#edge)" stroke-width="2" stroke-dasharray="90 380" stroke-linecap="round"/></g>
+  <g class="ring2"><circle cx="930" cy="250" r="190" fill="none" stroke="#00e5ff" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 9"/></g>
+  <g style="transform-origin:930px 250px;animation:spin 14s linear infinite;animation-delay:-0.0s"><circle cx="1080" cy="250" r="6" fill="#ff1f4b"/><circle cx="1080" cy="250" r="15.600000000000001" fill="#ff1f4b" opacity=".35" filter="url(#soft)"/></g><g style="transform-origin:930px 250px;animation:spin 14s linear infinite;animation-delay:-2.3s"><circle cx="1080" cy="250" r="4" fill="#00e5ff"/><circle cx="1080" cy="250" r="10.4" fill="#00e5ff" opacity=".35" filter="url(#soft)"/></g><g style="transform-origin:930px 250px;animation:spin 9s linear infinite;animation-delay:-4.6s"><circle cx="1042" cy="250" r="3.5" fill="#ffffff"/><circle cx="1042" cy="250" r="9.1" fill="#ffffff" opacity=".35" filter="url(#soft)"/></g><g style="transform-origin:930px 250px;animation:spin 22s linear infinite;animation-delay:-6.8999999999999995s"><circle cx="1120" cy="250" r="5" fill="#7a3cff"/><circle cx="1120" cy="250" r="13.0" fill="#7a3cff" opacity=".35" filter="url(#soft)"/></g>
+  <polygon class="coreb" points="930.0,172.0 997.5,211.0 997.5,289.0 930.0,328.0 862.5,289.0 862.5,211.0" fill="#ff1f4b" opacity=".5" filter="url(#soft)"/>
+  <g class="hexo"><polygon points="930.0,158.0 1009.7,204.0 1009.7,296.0 930.0,342.0 850.3,296.0 850.3,204.0" fill="none" stroke="#fff" stroke-opacity=".25" stroke-dasharray="6 8"/></g>
+  <polygon points="930.0,172.0 997.5,211.0 997.5,289.0 930.0,328.0 862.5,289.0 862.5,211.0" fill="url(#core)" stroke="#ff1f4b" stroke-width="2"/>
+  <text x="930" y="270" text-anchor="middle" class="mono">SB</text>
+  <g class="spider">
+    <line x1="1130" y1="0" x2="1130" y2="74" stroke="#fff" stroke-opacity=".45" stroke-width="1.3"/>
+    <g transform="translate(1130,86)" fill="#ff1f4b" stroke="#ff1f4b" stroke-width="2.4" stroke-linecap="round">
+      <ellipse rx="7" ry="9.5" stroke="none"/><circle cy="-11" r="5" stroke="none"/>
+      <path fill="none" d="M-6,-3 L-16,-13 L-21,-5 M6,-3 L16,-13 L21,-5 M-6,2 L-19,0 L-24,8 M6,2 L19,0 L24,8 M-5,6 L-16,13 L-19,22 M5,6 L16,13 L19,22 M-4,8 L-9,19 L-9,28 M4,8 L9,19 L9,28"/>
+    </g>
+  </g>
+
+  <!-- left copy -->
+  <g transform="translate(70,70)">
+    <rect width="236" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/>
+    <circle class="pdot" cx="20" cy="17" r="5" fill="#2bff88"/><circle cx="20" cy="17" r="9" fill="#2bff88" opacity=".3" filter="url(#soft)"/>
+    <text x="36" y="22" class="pill">OPEN TO COLLABS</text>
+  </g>
+  <text x="72" y="152" class="hi">HI, I'M</text>
+  <g transform="translate(66,248)">
+    <text class="name gr">SUSHANT</text><text class="name gc">SUSHANT</text><text class="name" fill="url(#nameG)">SUSHANT</text>
+  </g>
+  <g transform="translate(66,344)">
+    <text class="name" fill="none" stroke="url(#nameG2)" stroke-width="2">BODKE</text>
+  </g>
+  <g transform="translate(72,396)">
+    <text x="0" y="0" style="font:800 20px 'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#ff1f4b">&gt;</text>
+    <g transform="translate(24,0)"><text x="0" y="0" class="role" style="animation-delay:0s">WEB DEVELOPER</text><text x="0" y="0" class="role" style="animation-delay:3s">QA AUTOMATION ENGINEER</text><text x="0" y="0" class="role" style="animation-delay:6s">UI MOTION ENTHUSIAST</text></g>
+  </g>
+  <g transform="translate(70,430)"><g transform="translate(0,0)"><rect width="94" height="34" rx="17" fill="#ff1f4b" fill-opacity=".08" stroke="#ff1f4b" stroke-opacity=".55"/><circle cx="16" cy="17" r="3.5" fill="#ff1f4b"/><text x="27" y="22" class="chip">Next.js</text></g><g transform="translate(104.19999999999999,0)"><rect width="103" height="34" rx="17" fill="#00e5ff" fill-opacity=".08" stroke="#00e5ff" stroke-opacity=".55"/><circle cx="16" cy="17" r="3.5" fill="#00e5ff"/><text x="27" y="22" class="chip">Selenium</text></g><g transform="translate(217.0,0)"><rect width="103" height="34" rx="17" fill="#7a3cff" fill-opacity=".08" stroke="#7a3cff" stroke-opacity=".55"/><circle cx="16" cy="17" r="3.5" fill="#7a3cff"/><text x="27" y="22" class="chip">Cucumber</text></g><g transform="translate(329.8,0)"><rect width="120" height="34" rx="17" fill="#ffd479" fill-opacity=".08" stroke="#ffd479" stroke-opacity=".55"/><circle cx="16" cy="17" r="3.5" fill="#ffd479"/><text x="27" y="22" class="chip">TypeScript</text></g></g>
+  <text x="1152" y="490" text-anchor="end" class="foot">BUILDING · TESTING · SHIPPING</text>
+</g>
+<rect x="1" y="1" width="1198" height="518" rx="27" fill="none" stroke="url(#edge)" stroke-opacity=".6" stroke-width="1.5"/>
+</svg>
