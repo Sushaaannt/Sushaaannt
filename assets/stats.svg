@@ -31,7 +31,7 @@
   <rect x="20" y="0" width="222" height="1.2" fill="#fff" opacity=".3"/>
   <circle cx="236" cy="26" r="5" fill="#ff1f4b" class="pulse"/><circle cx="236" cy="26" r="9" fill="#ff1f4b" opacity=".25" filter="url(#gl)"/>
   <text x="22" y="34" class="k">CONTRIBUTIONS</text>
-  <text x="22" y="90" class="v">17</text>
+  <text x="22" y="90" class="v">23</text>
   <text x="22" y="114" class="u">last 12 months</text>
   <rect x="22" y="122" width="40" height="3" rx="1.5" fill="#ff1f4b"/>
 </g></g>
@@ -58,12 +58,12 @@
   <rect x="20" y="0" width="222" height="1.2" fill="#fff" opacity=".3"/>
   <circle cx="236" cy="26" r="5" fill="#ffd479" class="pulse"/><circle cx="236" cy="26" r="9" fill="#ffd479" opacity=".25" filter="url(#gl)"/>
   <text x="22" y="34" class="k">PUBLIC REPOS</text>
-  <text x="22" y="90" class="v">4</text>
+  <text x="22" y="90" class="v">5</text>
   <text x="22" y="114" class="u">open source</text>
   <rect x="22" y="122" width="40" height="3" rx="1.5" fill="#ffd479"/>
 </g></g>
 <text x="40" y="214" class="h" fill="#ff1f4b">// CONTRIBUTION MAP</text>
-<text x="1160" y="214" text-anchor="end" class="m">BEST DAY · 8 ON DEC 29</text>
+<text x="1160" y="214" text-anchor="end" class="m">BEST DAY · 14 ON DEC 29</text>
 <rect x="96.5" y="252" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="96.5" y="271" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="96.5" y="290" width="15" height="15" rx="4" fill="#17172a"/>
@@ -134,7 +134,7 @@
 <rect x="267.5" y="271" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="267.5" y="290" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="267.5" y="309" width="15" height="15" rx="4" fill="#17172a"/>
-<rect x="267.5" y="328" width="15" height="15" rx="4" fill="#d81e47" filter="url(#gl)" opacity=".8"/><rect x="267.5" y="328" width="15" height="15" rx="4" fill="#d81e47"/>
+<rect x="267.5" y="328" width="15" height="15" rx="4" fill="#8c1736"/>
 <rect x="267.5" y="347" width="15" height="15" rx="4" fill="#8c1736"/>
 <rect x="267.5" y="366" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="286.5" y="252" width="15" height="15" rx="4" fill="#17172a"/>
@@ -443,7 +443,8 @@
 <rect x="1084.5" y="252" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="1084.5" y="271" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="1084.5" y="290" width="15" height="15" rx="4" fill="#ff4d6d" filter="url(#gl)" opacity=".8"/><rect x="1084.5" y="290" width="15" height="15" rx="4" fill="#ff4d6d"/>
-<rect class="pulse" x="1082.5" y="288" width="19" height="19" rx="5" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
+<rect x="1084.5" y="309" width="15" height="15" rx="4" fill="#17172a"/>
+<rect class="pulse" x="1082.5" y="307" width="19" height="19" rx="5" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
 <text x="987" y="403" text-anchor="end" class="m">LESS</text>
 <rect x="995" y="391" width="15" height="15" rx="4" fill="#17172a"/>
 <rect x="1014" y="391" width="15" height="15" rx="4" fill="#4a1022"/>
@@ -454,19 +455,19 @@
 <text x="40" y="446" class="h" fill="#00e5ff">// LANGUAGES · PUBLIC REPOS</text>
 <rect x="40" y="466" width="1120" height="14" rx="7" fill="#17172a"/>
 <g class="bar" style="transform-origin:40px 0">
-<rect x="40.0" y="466" width="909.1" height="14" rx="7" fill="#4A9BFF"/>
-<rect x="952.1" y="466" width="140.8" height="14" rx="7" fill="#F89820"/>
-<rect x="1095.9" y="466" width="37.6" height="14" rx="7" fill="#9d7bff"/>
-<rect x="1136.5" y="466" width="17.0" height="14" rx="7" fill="#FFD43B"/>
-<rect x="1156.5" y="466" width="2.0" height="14" rx="7" fill="#23D96C"/>
-<rect x="1158.7" y="466" width="2.0" height="14" rx="7" fill="#F7DF1E"/>
+<rect x="40.0" y="466" width="788.1" height="14" rx="7" fill="#4A9BFF"/>
+<rect x="831.1" y="466" width="152.3" height="14" rx="7" fill="#F89820"/>
+<rect x="986.4" y="466" width="80.0" height="14" rx="7" fill="#F7DF1E"/>
+<rect x="1069.4" y="466" width="58.1" height="14" rx="7" fill="#9d7bff"/>
+<rect x="1130.5" y="466" width="14.4" height="14" rx="7" fill="#FFD43B"/>
+<rect x="1147.9" y="466" width="9.1" height="14" rx="7" fill="#FF6A3D"/>
 </g>
-<circle cx="46" cy="511" r="6" fill="#4A9BFF"/><circle cx="46" cy="511" r="9" fill="#4A9BFF" opacity=".3" filter="url(#gl)"/><text x="62" y="516" class="lg">TypeScript</text><text x="157" y="516" class="pc">81.4%</text>
-<circle cx="419" cy="511" r="6" fill="#F89820"/><circle cx="419" cy="511" r="9" fill="#F89820" opacity=".3" filter="url(#gl)"/><text x="435" y="516" class="lg">Java</text><text x="479" y="516" class="pc">12.8%</text>
-<circle cx="793" cy="511" r="6" fill="#9d7bff"/><circle cx="793" cy="511" r="9" fill="#9d7bff" opacity=".3" filter="url(#gl)"/><text x="809" y="516" class="lg">CSS</text><text x="844" y="516" class="pc">3.6%</text>
-<circle cx="46" cy="541" r="6" fill="#FFD43B"/><circle cx="46" cy="541" r="9" fill="#FFD43B" opacity=".3" filter="url(#gl)"/><text x="62" y="546" class="lg">Python</text><text x="123" y="546" class="pc">1.8%</text>
-<circle cx="419" cy="541" r="6" fill="#23D96C"/><circle cx="419" cy="541" r="9" fill="#23D96C" opacity=".3" filter="url(#gl)"/><text x="435" y="546" class="lg">Gherkin</text><text x="505" y="546" class="pc">0.2%</text>
-<circle cx="793" cy="541" r="6" fill="#F7DF1E"/><circle cx="793" cy="541" r="9" fill="#F7DF1E" opacity=".3" filter="url(#gl)"/><text x="809" y="546" class="lg">JavaScript</text><text x="904" y="546" class="pc">0.1%</text>
-<text x="1160" y="580" text-anchor="end" class="m">UPDATED 29 DEC 2026 · PUBLIC ACTIVITY</text>
+<circle cx="46" cy="511" r="6" fill="#4A9BFF"/><circle cx="46" cy="511" r="9" fill="#4A9BFF" opacity=".3" filter="url(#gl)"/><text x="62" y="516" class="lg">TypeScript</text><text x="157" y="516" class="pc">70.6%</text>
+<circle cx="419" cy="511" r="6" fill="#F89820"/><circle cx="419" cy="511" r="9" fill="#F89820" opacity=".3" filter="url(#gl)"/><text x="435" y="516" class="lg">Java</text><text x="479" y="516" class="pc">13.9%</text>
+<circle cx="793" cy="511" r="6" fill="#F7DF1E"/><circle cx="793" cy="511" r="9" fill="#F7DF1E" opacity=".3" filter="url(#gl)"/><text x="809" y="516" class="lg">JavaScript</text><text x="904" y="516" class="pc">7.4%</text>
+<circle cx="46" cy="541" r="6" fill="#9d7bff"/><circle cx="46" cy="541" r="9" fill="#9d7bff" opacity=".3" filter="url(#gl)"/><text x="62" y="546" class="lg">CSS</text><text x="98" y="546" class="pc">5.5%</text>
+<circle cx="419" cy="541" r="6" fill="#FFD43B"/><circle cx="419" cy="541" r="9" fill="#FFD43B" opacity=".3" filter="url(#gl)"/><text x="435" y="546" class="lg">Python</text><text x="496" y="546" class="pc">1.6%</text>
+<circle cx="793" cy="541" r="6" fill="#FF6A3D"/><circle cx="793" cy="541" r="9" fill="#FF6A3D" opacity=".3" filter="url(#gl)"/><text x="809" y="546" class="lg">HTML</text><text x="853" y="546" class="pc">1.1%</text>
+<text x="1160" y="580" text-anchor="end" class="m">UPDATED 30 DEC 2026 · PUBLIC ACTIVITY</text>
 <rect x="1" y="1" width="1198" height="598" rx="23" fill="none" stroke="url(#edge)" stroke-opacity=".55" stroke-width="1.5"/>
 </svg>
